@@ -105,4 +105,6 @@ nav:
               - Confluence: engineering-systems/scalable-it-space-power/confluence.md
               - easeRequirements: engineering-systems/scalable-it-space-power/ease-requirements.md
               - OpenTAP + Python: engineering-systems/scalable-it-space-power/opentap-python.md
-              - Operations Dashboard: engineering-systems/scalable-it-space-power/operations-dashboard.md          
+              - Operations Dashboard: engineering-systems/scalable-it-space-power/operations-dashboard.md
+  - Technical Notes:
+      - Project AirSim on Intel Vulkan: technical-notes/airsim-intel-vulkan/index.md
