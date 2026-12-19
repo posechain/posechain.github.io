@@ -23,6 +23,14 @@ This portfolio highlights selected engineering work emphasizing:
 
 ---
 
+## Technical Notes
+
+[Project AirSim on Intel GPUs: Fixing Vulkan Camera Artifacts in Unreal Engine 5.7](technical-notes/airsim-intel-vulkan/index.md)
+
+How I traced stationary stripes in a moving camera to the rendering pipeline and verified a workaround on two Intel GPUs.
+
+---
+
 ## Selected Work
 
 ### Optical Tracking & Fast Steering Mirror Control

@@ -1,4 +1,9 @@
-# When a turning camera sees stationary stripes
+---
+title: "Project AirSim on Intel GPUs: Fixing Vulkan Camera Artifacts in Unreal Engine 5.7"
+description: "How disabling depth of field cleared eight-pixel vertical bands and false colors in Project AirSim on Intel N100 and UHD 620 under Linux Vulkan."
+---
+
+# Project AirSim on Intel GPUs: Fixing Vulkan Camera Artifacts in Unreal Engine 5.7
 
 *Jason Force · 18 December 2026*
 
@@ -58,6 +63,6 @@ Both cameras passed. The i7 had also encountered a separate failure on kernel 6.
 
 ## What a clean image buys us
 
-The longer hardware captures each delivered 600 images and 6,000 IMU samples. On the i7 recording, automatic initialization produced 491 state rows over the replay. On the N100, OpenVINS initialized at 5.50 seconds, then diverged badly. Its reported final position error was 428 m.
+The longer hardware captures each delivered 600 images and 6,000 IMU samples. On the i7 recording, OpenVINS initialized automatically and produced 491 state rows over the replay. On the N100, OpenVINS initialized at 5.50 seconds, then diverged badly. Its reported final position error was 428 m.
 
 I now use two separate acceptance tests. The camera must deliver a moving scene with continuous timestamps and no screen-fixed bands. The estimator must independently reproduce the measured trajectory. So far the workaround passes the first test. The underlying renderer defect and the source of the trajectory error remain open.
